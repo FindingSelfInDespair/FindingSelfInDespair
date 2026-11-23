@@ -1,16 +1,44 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**FindingSelfInDespair/FindingSelfInDespair** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# tetraquark
 
-Here are some ideas to get you started:
+Десктопные утилиты и разные пет-проекты под настроение.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### Проекты
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="https://raw.githubusercontent.com/FindingSelfInDespair/NetFixer/main/build/appicon.png" width="56" height="56" alt="NetFixer" />
+        <h4>NetFixer</h4>
+      </div>
+      <p align="center">
+        Утилита для быстрого сброса и восстановления сети в Windows после VPN и сбоев.
+      </p>
+      <p align="center">
+        <a href="https://github.com/FindingSelfInDespair/NetFixer">Код</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/FindingSelfInDespair/NetFixer/releases/latest">Скачать</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="https://raw.githubusercontent.com/FindingSelfInDespair/TetraDrop/main/build/appicon.png" width="56" height="56" alt="TetraDrop" />
+        <h4>TetraDrop</h4>
+      </div>
+      <p align="center">
+        Обмен файлами, папками и ссылками между телефоном и ПК по локальному Wi-Fi через QR-код.
+      </p>
+      <p align="center">
+        <a href="https://github.com/FindingSelfInDespair/TetraDrop">Код</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/FindingSelfInDespair/TetraDrop/releases/latest">Скачать</a>
+      </p>
+    </td>
+  </tr>
+</table>
