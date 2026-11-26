@@ -14,7 +14,7 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <div align="center">
         <img src="https://raw.githubusercontent.com/FindingSelfInDespair/NetFixer/main/build/appicon.png" width="56" height="56" alt="NetFixer" />
         <h4>NetFixer</h4>
@@ -28,7 +28,7 @@
         <a href="https://github.com/FindingSelfInDespair/NetFixer/releases/latest">Скачать</a>
       </p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <div align="center">
         <img src="https://raw.githubusercontent.com/FindingSelfInDespair/TetraDrop/main/build/appicon.png" width="56" height="56" alt="TetraDrop" />
         <h4>TetraDrop</h4>
@@ -42,7 +42,9 @@
         <a href="https://github.com/FindingSelfInDespair/TetraDrop/releases/latest">Скачать</a>
       </p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <div align="center">
         <img src="https://raw.githubusercontent.com/FindingSelfInDespair/TetraRain/main/build/appicon.png" width="56" height="56" alt="TetraRain" />
         <h4>TetraRain</h4>
@@ -54,6 +56,20 @@
         <a href="https://github.com/FindingSelfInDespair/TetraRain">Код</a>
         &nbsp;·&nbsp;
         <a href="https://github.com/FindingSelfInDespair/TetraRain/releases/latest">Скачать</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="https://raw.githubusercontent.com/FindingSelfInDespair/DeskFolders/main/build/appicon.png" width="56" height="56" alt="DeskFolders" />
+        <h4>DeskFolders</h4>
+      </div>
+      <p align="center">
+        Виджет-папки для рабочего стола Windows в стиле iOS, Launchpad-поиск и умный авто-разбор ярлыков.
+      </p>
+      <p align="center">
+        <a href="https://github.com/FindingSelfInDespair/DeskFolders">Код</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/FindingSelfInDespair/DeskFolders/releases/latest">Скачать</a>
       </p>
     </td>
   </tr>
